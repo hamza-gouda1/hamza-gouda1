@@ -14,7 +14,6 @@ Software & systems engineer in Cairo (CS, MSA University — class of 2029). I b
 | **[Bordeaux GNOME & Atelier Studio](https://github.com/hamza-gouda1/bordeaux-gnome)** | Rust, GTK 4, Libadwaita, GJS, Python | Complete GNOME 46–49 design system from top bar to GRUB/Plymouth/GDM: native Rust Studio control center (`~809 KB`), CLI, PyCairo cursors, architectural icons, acoustic soundscape, WCAG-tested tokens |
 | **[Asusius](https://github.com/hamza-gouda1/asusius)** | Python, GTK 4, Libadwaita, systemd | ASUS TUF & ROG laptop control for Linux: GUI, CLI, GNOME Quick Settings toggle, and MCP server ([Latest release](https://github.com/hamza-gouda1/asusius/releases/latest) · [Quickstart](https://github.com/hamza-gouda1/asusius/blob/main/docs/QUICKSTART.md)) |
 | **[rtl8852ce-bt-coex](https://github.com/hamza-gouda1/rtl8852ce-bt-coex)** | Linux Kernel, rtw89, Shell | Instrumented `rtw89` to resolve Bluetooth audio stalls under heavy Wi-Fi (488 stalls / 10 min across 37,149 packets) with zero kernel rebuild ([Write-up](https://github.com/hamza-gouda1/rtl8852ce-bt-coex/blob/main/docs/SOLUTION.md) · [Measurements](https://github.com/hamza-gouda1/rtl8852ce-bt-coex/blob/main/docs/MEASUREMENTS.md)) |
-| **[terminal3-adk-deployment](https://github.com/hamza-gouda1/terminal3-adk-deployment)** | Rust, WASM / WASI | Confidential-TEE agent budget guard smart contract compiled to WASM/WASI and verified on testnet |
 
 ## Open-Source Forks & Contributions
 
