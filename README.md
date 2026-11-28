@@ -1,33 +1,35 @@
 # Hamza Gouda
 
-Software engineer in Cairo. I build web apps, internal dashboards and AI tools for businesses, with automated tests on every project. Computer Science at MSA University (class of 2029). I work in Arabic and English.
+Software & systems engineer in Cairo (CS, MSA University — class of 2029). I build low-footprint Linux desktop & kernel tooling in **Rust**, **GTK 4 / Libadwaita**, and **C/GJS**, alongside full-stack web systems and applied AI applications with automated tests on every project. Bilingual in Arabic and English.
 
-**Open to freelance work and remote contract roles.** [Email me](mailto:hraafat357@gmail.com) at hraafat357@gmail.com · [LinkedIn](https://www.linkedin.com/in/hamzagouda/)
+**Open to freelance & remote contract engineering.**  
+[hraafat357@gmail.com](mailto:hraafat357@gmail.com) · [LinkedIn](https://www.linkedin.com/in/hamzagouda/)
 
-## What I can build for you
+---
 
-- Catalog and landing sites that turn visitors into WhatsApp leads
-- Staff and task dashboards for schools, clinics and offices
-- Arabic AI assistants that answer from your own documents
-- Small automations: Excel to web forms, scrapers, report scripts
+## Flagship Open Source
 
-## Open source
+| Project | Stack | Focus |
+|---|---|---|
+| **[Bordeaux GNOME & Atelier Studio](https://github.com/hamza-gouda1/bordeaux-gnome)** | Rust, GTK 4, Libadwaita, GJS, Python | Complete GNOME 46–49 design system from top bar to GRUB/Plymouth/GDM: native Rust Studio control center (`~809 KB`), CLI, PyCairo cursors, architectural icons, acoustic soundscape, WCAG-tested tokens |
+| **[gaze-turbo](https://github.com/hamza-gouda1/gaze-turbo)** | Rust, V4L2, ONNX / IR | Low-latency V4L2 + active-IR Linux facial authentication engine tuned for fast unlock and minimal memory footprint |
+| **[Asusius](https://github.com/hamza-gouda1/asusius)** | Python, GTK 4, Libadwaita, systemd | ASUS TUF & ROG laptop control for Linux: GUI, CLI, GNOME Quick Settings toggle, and MCP server ([Latest release](https://github.com/hamza-gouda1/asusius/releases/latest) · [Quickstart](https://github.com/hamza-gouda1/asusius/blob/main/docs/QUICKSTART.md)) |
+| **[rtl8852ce-bt-coex](https://github.com/hamza-gouda1/rtl8852ce-bt-coex)** | Linux Kernel, rtw89, Shell | Instrumented `rtw89` to resolve Bluetooth audio stalls under heavy Wi-Fi (488 stalls / 10 min across 37,149 packets) with zero kernel rebuild ([Write-up](https://github.com/hamza-gouda1/rtl8852ce-bt-coex/blob/main/docs/SOLUTION.md) · [Measurements](https://github.com/hamza-gouda1/rtl8852ce-bt-coex/blob/main/docs/MEASUREMENTS.md)) |
+| **[terminal3-adk-deployment](https://github.com/hamza-gouda1/terminal3-adk-deployment)** | Rust, WASM / WASI | Confidential-TEE agent budget guard smart contract compiled to WASM/WASI and verified on testnet |
 
-- **[Asusius](https://github.com/hamza-gouda1/asusius)**: ASUS TUF and ROG laptop control for Linux. A GTK4/Libadwaita app, a CLI, a GNOME Quick Settings toggle and an MCP server for AI agents. [Latest release](https://github.com/hamza-gouda1/asusius/releases/latest) · [2-minute quickstart](https://github.com/hamza-gouda1/asusius/blob/main/docs/QUICKSTART.md) · [Walkthrough](https://github.com/hamza-gouda1/asusius/blob/main/docs/demo/quickstart.gif)
-- **[RTL8852CE Bluetooth fix](https://github.com/hamza-gouda1/rtl8852ce-bt-coex)**: Bluetooth audio on this Realtek card stalled whenever Wi-Fi was busy (488 stalls in 10 minutes, across 37,149 captured packets). I instrumented the rtw89 driver, traced the cause to a firmware coexistence mismatch, and shipped a fix that needs no kernel rebuild. Tested on one laptop so far. [Write-up](https://github.com/hamza-gouda1/rtl8852ce-bt-coex/blob/main/docs/SOLUTION.md) · [Measurements](https://github.com/hamza-gouda1/rtl8852ce-bt-coex/blob/main/docs/MEASUREMENTS.md)
-- **[Bordeaux GNOME](https://github.com/hamza-gouda1/bordeaux-gnome)**: a burgundy theme family for GNOME 46, from the top bar to the boot screen, with contrast checked in CI.
+## Client Systems (Private)
 
-## Client work (private repositories)
+- **Wholesale Catalog & Lead System**: Arabic RTL B2B car-care platform with privacy/retention workflows and automated daily backups — **Node 22, Express 5, SQLite** (207 automated tests).
+- **School Operations Dashboard**: Workflow & deadline platform managing 25 teachers across 6 departments with AI-drafted reminders — **Next.js 16, Prisma, PostgreSQL, OpenAI API**.
+- **Church Attendance Platform**: Bilingual Arabic/English QR check-in and Excel import/export portal (volunteer, with Kirlos Ashraf) — **Next.js, React 19**.
 
-- **Wholesale catalog and lead system** for a car-care supplier. Arabic RTL catalog, lead capture with a privacy notice and retention rules, daily backups. Node 22, Express 5, SQLite. 207 automated tests.
-- **Operations dashboard** for a school stage head managing 25 teachers in 6 departments. Deadline tracking and AI-drafted reminders sent through Gmail. Next.js 16, Prisma, PostgreSQL, OpenAI API.
-- **Church attendance app** (volunteer, with Kirlos Ashraf). Bilingual Arabic/English, QR check-in, Excel import and export. Next.js, React 19.
+## Research & Applied ML (Private, Active)
 
-## Research and ML (private, in progress)
+- **BirdSeye**: Automated essay scoring built on LoRA fine-tuned **Qwen3-4B** with a pre-registered 225-essay benchmark and a full-provenance human review interface.
+- **Lex Suprema**: Arabic legal research over Egyptian legislation backed by a **Neo4j** knowledge graph, hybrid vector + keyword retrieval, reranking, and an article-citation validator that rejects fabricated citations.
 
-- **BirdSeye**: LLM essay scoring for a university writing course. LoRA fine-tuning of Qwen3-4B, a pre-registered evaluation on 225 held-out essays, and a review app where every human grade keeps its full provenance.
-- **Lex Suprema**: Arabic legal research over Egyptian legislation. A Neo4j graph with vector and keyword retrieval, reranking, and a validator that rejects citations to articles that do not exist.
+## Engineering Stack
 
-## Tools
-
-Python · TypeScript · Next.js · Node.js · PostgreSQL · SQLite · LLM APIs · Neo4j · GTK 4 · systemd · Bash · Java (Android)
+- **Systems & Desktop**: Rust · GTK 4 · Libadwaita · GNOME Shell / GJS · Linux / systemd · Bash
+- **Web & Data**: TypeScript · Next.js · Node.js · PostgreSQL · SQLite · Neo4j
+- **AI & Tooling**: Python · PyTorch / LoRA · LLM APIs · GraphRAG · Java (Android)
