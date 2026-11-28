@@ -20,7 +20,7 @@ Software & systems engineer in Cairo (CS, MSA University — class of 2029). I b
 
 | Fork / Upstream | Stack | My Additions |
 |---|---|---|
-| **[gaze-turbo](https://github.com/hamza-gouda1/gaze-turbo)** *(fork of [GunduLabs/gaze](https://github.com/GunduLabs/gaze))* | Rust, V4L2, ONNX, D-Bus | Added direct V4L2 `mmap` GREY capture, zero-probe PipeWire resolution, active-IR strobe liveness, reusable inference scratch tensors, and bounded thread/memory pools — cut IR unlock latency from `777–4988 ms` to `431–452 ms` (`329–352 ms` opt-in single-frame strobe) and daemon footprint from 65 threads / 4.56 GiB VSZ to 8 threads / 261 MiB VSZ / `48–76 MB` RAM ([Exact diff vs. upstream v0.5.3](https://github.com/hamza-gouda1/gaze-turbo/compare/v0.5.3...main) · [Benchmarks](https://github.com/hamza-gouda1/gaze-turbo#measured-benchmarks)) |
+| **[gaze-turbo](https://github.com/hamza-gouda1/gaze-turbo)** *(fork of [GunduLabs/gaze](https://github.com/GunduLabs/gaze))* | Rust, V4L2, ONNX, D-Bus | Direct V4L2 `mmap` GREY capture, zero-probe PipeWire resolution, zero-alloc raw-GREY dark-frame polling, active-IR strobe liveness, event-driven `PrepareForSleep` wake pre-warm (with anti-replay stale-frame drain), boot-persistent `uvcvideo` USB wake, and bounded thread/memory pools — cut IR unlock latency from `777–4988 ms` to `310–318 ms` cold-open PAM (`431–452 ms` default 2-frame strobe) and **`165.8 ms` suspend/wake unlock**, while shrinking daemon footprint from 65 threads / 4.56 GiB VSZ to 8 threads / 261 MiB VSZ / `47.4 MB` idle RAM (`0 B` swap) ([Exact diff vs. upstream v0.5.3](https://github.com/hamza-gouda1/gaze-turbo/compare/v0.5.3...main) · [Benchmarks](https://github.com/hamza-gouda1/gaze-turbo#measured-benchmarks)) |
 
 ## Client Systems (Private)
 
