@@ -26,7 +26,7 @@ Software & systems engineer in Cairo (CS, MSA University — class of 2029). I b
 
 ## Client & Private Systems
 
-- **Wholesale Catalog & Lead System**: Arabic RTL B2B car-care platform with privacy/retention workflows and automated daily backups — **Node 22, Express 5, SQLite** (207 automated tests).
+- **Wholesale Catalog & Lead System**: Arabic RTL B2B car-care platform with signed cookie/CSRF admin CRUD, dynamic WhatsApp routing, privacy/retention workflows, and automated daily WAL backups — **Node 22, Express 5, SQLite** (91 behavioral HTTP/SQLite tests + Playwright Chromium E2E in CI).
 - **School Operations Dashboard**: Workflow & deadline platform managing 25 teachers across 6 departments with AI-drafted reminders — **Next.js 16, Prisma, PostgreSQL, OpenAI API**.
 - **Church Attendance Platform**: Bilingual Arabic/English QR check-in and Excel import/export portal (volunteer, with Kirlos Ashraf) — **Next.js, React 19**.
 - **K2501 Car Launcher**: Custom userspace Android head-unit launcher built for Allwinner K2501 automotive hardware — **Java, Android**.
