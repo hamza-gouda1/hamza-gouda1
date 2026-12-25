@@ -6,17 +6,16 @@ Systems & Rust engineer in Cairo (CS, MSA University '29). I build low-footprint
 
 ## Upstream Open-Source Contributions
 
-### Merged (7 Code PRs + 1 Directory Listing)
+### Merged (9 Code PRs + 1 Directory Listing)
 
-- **[GunduLabs/gaze](https://github.com/GunduLabs/gaze)** (Rust, V4L2, ONNX, D-Bus) — 5 merged PRs: lazy ONNX sessions ([#1099](https://github.com/GunduLabs/gaze/pull/1099)), zero-copy IR buffers ([#1100](https://github.com/GunduLabs/gaze/pull/1100)), parallel D-Bus probes ([#1101](https://github.com/GunduLabs/gaze/pull/1101)), direct V4L2 `mmap` ([#1102](https://github.com/GunduLabs/gaze/pull/1102)), and wake pre-warm ([#1119](https://github.com/GunduLabs/gaze/pull/1119)).
+- **[GunduLabs/gaze](https://github.com/GunduLabs/gaze)** (Rust, V4L2, ONNX, D-Bus) — 7 merged PRs: lazy ONNX sessions ([#1099](https://github.com/GunduLabs/gaze/pull/1099)), zero-copy IR buffers ([#1100](https://github.com/GunduLabs/gaze/pull/1100)), parallel D-Bus probes ([#1101](https://github.com/GunduLabs/gaze/pull/1101)), direct V4L2 `mmap` ([#1102](https://github.com/GunduLabs/gaze/pull/1102)), wake pre-warm ([#1119](https://github.com/GunduLabs/gaze/pull/1119)), Rust `1.101` clippy ([#1317](https://github.com/GunduLabs/gaze/pull/1317)), and zero-alloc dim IR skipping ([#1318](https://github.com/GunduLabs/gaze/pull/1318)).
 - **[gtk-rs/gtk4-rs#2413](https://github.com/gtk-rs/gtk4-rs/pull/2413)** — Preserved GObject refcount in Wayland `gdk::Surface::destroy` (`@sdroege`).
 - **[ubuntu/dash-to-dock#2817](https://github.com/ubuntu/dash-to-dock/pull/2817)** — Aligned horizontal dock-scroll workspace direction with GNOME Shell RTL (`@3v1n0`).
 - **Curated Listing:** [fosslife/awesome-ricing#97](https://github.com/fosslife/awesome-ricing/pull/97) (merged).
 
-### Active Open PRs (13 Engineering PRs)
+### Active Open PRs (10 Engineering PRs)
 
-- **Biometrics & V4L2:** [GunduLabs/gaze#1317](https://github.com/GunduLabs/gaze/pull/1317), [#1318](https://github.com/GunduLabs/gaze/pull/1318), [#1319](https://github.com/GunduLabs/gaze/pull/1319) *(Rust `1.101` clippy, zero-alloc dim IR skipping, parallel lid + seat preflight)*.
-- **IPC, Coreutils & Desktop:** [z-galaxy/zbus#2229](https://github.com/z-galaxy/zbus/pull/2229) *(approved by `@zeenix`, 29/29 CI)* · [gtk-rs/gtk-rs-core#2135](https://github.com/gtk-rs/gtk-rs-core/pull/2135) *(58/58 CI)* · [uutils/coreutils#17553](https://github.com/uutils/coreutils/pull/17553) *(103/103 CI)* · [ubuntu/dash-to-dock#2818](https://github.com/ubuntu/dash-to-dock/pull/2818) *(2/2 CI)*.
+- **IPC, Coreutils & Desktop:** [z-galaxy/zbus#2229](https://github.com/z-galaxy/zbus/pull/2229) *(under review, 29/29 CI)* · [gtk-rs/gtk-rs-core#2135](https://github.com/gtk-rs/gtk-rs-core/pull/2135) *(58/58 CI)* · [uutils/coreutils#17553](https://github.com/uutils/coreutils/pull/17553) *(103/103 CI)* · [ubuntu/dash-to-dock#2818](https://github.com/ubuntu/dash-to-dock/pull/2818) *(2/2 CI)*.
 - **Databases & Storage:** [valkey-io/valkey#6117](https://github.com/valkey-io/valkey/pull/6117), [#6118](https://github.com/valkey-io/valkey/pull/6118), [#6119](https://github.com/valkey-io/valkey/pull/6119) *(3 C PRs, cleared for human review)* · [tursodatabase/turso#14110](https://github.com/tursodatabase/turso/pull/14110) *(Rust SQL VM, CI & Autofixer green)*.
 - **AI Inference & Networking:** [huggingface/candle#4300](https://github.com/huggingface/candle/pull/4300) *(x86 Q5K AVX-VNNI/AVX2 matmul, LGTM)* · [seanmonstar/reqwest#3164](https://github.com/seanmonstar/reqwest/pull/3164) *(HTTP/3 0-RTT)*.
 - **Directory Listings:** [Kazhnuz/awesome-gnome#229](https://github.com/Kazhnuz/awesome-gnome/pull/229) · [punkpeye/awesome-mcp-servers#22147](https://github.com/punkpeye/awesome-mcp-servers/pull/22147).
