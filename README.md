@@ -13,9 +13,9 @@ Systems & Rust engineer in Cairo (CS, MSA University '29). I build low-footprint
 - **[ubuntu/dash-to-dock#2817](https://github.com/ubuntu/dash-to-dock/pull/2817)** — Aligned horizontal dock-scroll workspace direction with GNOME Shell RTL (`@3v1n0`).
 - **Curated Listing:** [fosslife/awesome-ricing#97](https://github.com/fosslife/awesome-ricing/pull/97) (merged).
 
-### Active Open PRs (10 Engineering PRs)
+### Active Open PRs (9 Engineering PRs)
 
-- **IPC, Coreutils & Desktop:** [z-galaxy/zbus#2229](https://github.com/z-galaxy/zbus/pull/2229) *(under review, 29/29 CI)* · [gtk-rs/gtk-rs-core#2135](https://github.com/gtk-rs/gtk-rs-core/pull/2135) *(58/58 CI)* · [uutils/coreutils#17553](https://github.com/uutils/coreutils/pull/17553) *(103/103 CI)* · [ubuntu/dash-to-dock#2818](https://github.com/ubuntu/dash-to-dock/pull/2818) *(2/2 CI)*.
+- **GLib, Coreutils & Desktop:** [gtk-rs/gtk-rs-core#2135](https://github.com/gtk-rs/gtk-rs-core/pull/2135) *(58/58 CI)* · [uutils/coreutils#17553](https://github.com/uutils/coreutils/pull/17553) *(103/103 CI)* · [ubuntu/dash-to-dock#2818](https://github.com/ubuntu/dash-to-dock/pull/2818) *(2/2 CI)*.
 - **Databases & Storage:** [valkey-io/valkey#6117](https://github.com/valkey-io/valkey/pull/6117), [#6118](https://github.com/valkey-io/valkey/pull/6118), [#6119](https://github.com/valkey-io/valkey/pull/6119) *(3 C PRs, cleared for human review)* · [tursodatabase/turso#14110](https://github.com/tursodatabase/turso/pull/14110) *(Rust SQL VM, CI & Autofixer green)*.
 - **AI Inference & Networking:** [huggingface/candle#4300](https://github.com/huggingface/candle/pull/4300) *(x86 Q5K AVX-VNNI/AVX2 matmul, LGTM)* · [seanmonstar/reqwest#3164](https://github.com/seanmonstar/reqwest/pull/3164) *(HTTP/3 0-RTT)*.
 - **Directory Listings:** [Kazhnuz/awesome-gnome#229](https://github.com/Kazhnuz/awesome-gnome/pull/229) · [punkpeye/awesome-mcp-servers#22147](https://github.com/punkpeye/awesome-mcp-servers/pull/22147).
