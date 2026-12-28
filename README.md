@@ -2,6 +2,8 @@
 
 Systems & Rust engineer in Cairo (CS, MSA University '29). I build low-footprint tools in **Rust**, **C**, **GTK 4 / Libadwaita**, and **GJS**, work on database internals, Linux kernel hardware bugs, and AI inference kernels, and ship tested full-stack web software. **Available for scoped remote contracts.**
 
+**Core Tracks:** **Systems & Linux** (`Rust`, `C`, `rtw89`, `GTK 4`, `V4L2`) · **Databases & AI Infra** (`Valkey`, `Turso`, `Candle`, `MCP`, `Neo4j`) · **Full-Stack Web** (`TypeScript`, `Next.js`, `Node`, `PostgreSQL`, `Playwright`)
+
 [Portfolio](https://hamza-gouda1.github.io) · [1-Page CV (PDF)](https://hamza-gouda1.github.io/assets/Hamza_Gouda_CV.pdf) · [Upwork](https://www.upwork.com/freelancers/~012b3a81e8673146b8) · [Postmortems](https://hamza-gouda1.github.io/#writing) · [LinkedIn](https://www.linkedin.com/in/hamzagouda/) · [hraafat357@gmail.com](mailto:hraafat357@gmail.com)
 
 ## Upstream Open-Source Contributions
@@ -26,12 +28,12 @@ Systems & Rust engineer in Cairo (CS, MSA University '29). I build low-footprint
 
 | Repository | Stack | Verified Outcome |
 |---|---|---|
-| **[asusius](https://github.com/hamza-gouda1/asusius)** | Rust, GTK 4, polkit, MCP | `v1.7.0`: direct `/sys` + USB HID Aura + expanded `asus-armoury` (`321 KiB` `forbid(unsafe_code)` helper, `asusd` optional), `5.55 MiB` live daemon `VmRSS` (`0` `/dev/nvidia*` FDs, `24.1–35.8 ms` PPD switch, v1.6.0 baseline), `cardwire` + legacy `supergfxd`, APT/`dnf`/`pacman`/`zypper` updates, attested `.deb`, `2,689` Rust tests, `1,025` GJS assertions, `105/105` Mutter QA ([Performance](https://github.com/hamza-gouda1/asusius/blob/main/docs/PERFORMANCE.md)). |
-| **[rtl8852ce-bt-coex](https://github.com/hamza-gouda1/rtl8852ce-bt-coex)** | Linux Kernel (`rtw89`), DKMS | Traced `35/35` stock `SET_CX_POLICY` FW refusals; under `25 Mbit/s` Wi-Fi load lifted 5 GHz campus A2DP `0–7%` → `100%` and 2.4 GHz hotspot (TDMA override) `27%` → `98–100%` (`0` stalls; 2.4 GHz campus AP retest pending) ([Postmortem](https://hamza-gouda1.github.io/writing/rtw89-coex/)). |
-| **[gaze-turbo](https://github.com/hamza-gouda1/gaze-turbo)** | Rust, V4L2, ONNX, PAM | Rebased on `v0.7.0` (`1,118` Rust tests, `0` advisories, `+11 KiB` delta); live FX608JHR `v0.7.0` 1-frame `10/10` pass, `p50 324.0 ms`, `74.0 MB` cgroup (`74.1 MB` peak), `269.7 MiB` VSZ; historical `v0.6.1` PAM default `537.3 ms` → `415.5 ms` ([Benchmarks](https://github.com/hamza-gouda1/gaze-turbo#live-on-hardware-v070-benchmark-fx608jhr-2026-12-26)). |
-| **[espial](https://github.com/hamza-gouda1/espial)** | Rust, MCP, GNOME Shell | `v0.4.0` ([Release](https://github.com/hamza-gouda1/espial/releases/tag/v0.4.0) · [crates.io](https://crates.io/crates/espial)): `2.21 MiB` stripped (`0 unsafe`, `53` crates), 8 providers (Codex, Antigravity, Claude, Z.ai, OpenRouter, DeepSeek, Kimi, custom HTTPS), `97` Rust tests, read-only stdio MCP, zero timer polling. |
-| **[bordeaux-gnome](https://github.com/hamza-gouda1/bordeaux-gnome)** | Rust, GTK 4, GLSL | `v0.4.8`: `844 KiB` Studio, direct-stage GLSL (`0 fps` idle, `114/114` traces), `399/399` WCAG 2.1 contrast pairs, `31/31` repo checks + autohide dock FBO & DateMenu/scrollbar/joined-notch QA. |
-| **[hippocrene](https://github.com/hamza-gouda1/hippocrene)** | GJS, GLSL, Rust PipeWire | `v0.1.8` (GNOME 46): paused `0 fps` / `0.19%` i915 render at `165 Hz` (`1.30%` whole-Shell CPU), `3.11 MiB` PipeWire helper, bounded pipe cleanup (`22/22` suites), RTL Arabic Pango lyrics. |
+| **[asusius](https://github.com/hamza-gouda1/asusius)** | Rust, GTK 4, polkit, MCP | `v1.7.0`: `5.55 MiB` daemon (`0` dGPU FDs) · `2,689` Rust + `1,025` GJS tests ([Performance](https://github.com/hamza-gouda1/asusius/blob/main/docs/PERFORMANCE.md)) |
+| **[rtl8852ce-bt-coex](https://github.com/hamza-gouda1/rtl8852ce-bt-coex)** | Linux Kernel (`rtw89`), DKMS | `35/35` FW refusals traced · `5 GHz` A2DP `0–7%` → `100%` ([Postmortem](https://hamza-gouda1.github.io/writing/rtw89-coex/)) |
+| **[gaze-turbo](https://github.com/hamza-gouda1/gaze-turbo)** | Rust, V4L2, ONNX, PAM | `7` merged upstream PRs · `p50 324.0 ms` (`74.0 MB` cgroup) ([Benchmarks](https://github.com/hamza-gouda1/gaze-turbo#live-on-hardware-v070-benchmark-fx608jhr-2026-12-26)) |
+| **[espial](https://github.com/hamza-gouda1/espial)** | Rust, MCP, GNOME Shell | `v0.4.0`: `2.21 MiB` (`0 unsafe`) · `8` providers + MCP ([crates.io](https://crates.io/crates/espial)) |
+| **[bordeaux-gnome](https://github.com/hamza-gouda1/bordeaux-gnome)** | Rust, GTK 4, GLSL | `v0.4.8`: `0 fps` idle GLSL · `399/399` WCAG AA pairs ([Release](https://github.com/hamza-gouda1/bordeaux-gnome/releases/tag/v0.4.8)) |
+| **[hippocrene](https://github.com/hamza-gouda1/hippocrene)** | GJS, GLSL, Rust PipeWire | `v0.1.8`: `0.19%` i915 paused (`165 Hz`) · `3.11 MiB` PipeWire ([Release](https://github.com/hamza-gouda1/hippocrene/releases/tag/v0.1.8)) |
 
 ## Client Work & Private Research
 
