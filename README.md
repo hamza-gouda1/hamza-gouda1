@@ -28,7 +28,7 @@ Systems, Rust, and full-stack engineer in Cairo (CS, MSA University '29). I fix 
 
 | Repository | Stack | Verified Outcome |
 |---|---|---|
-| **[asusius](https://github.com/hamza-gouda1/asusius)** | Rust, GTK 4, polkit, MCP | `v1.7.0`: `5.97 MiB` live daemon (`0` dGPU FDs) · `208.2 → 20.23 MiB` GUI heap · `2,689` Rust + `1,025` GJS tests ([Performance](https://github.com/hamza-gouda1/asusius/blob/main/docs/PERFORMANCE.md)) |
+| **[asusius](https://github.com/hamza-gouda1/asusius)** | Rust, GTK 4, polkit, MCP | `v1.8.0`: `5.97 MiB` live daemon (`0` dGPU FDs) · `208.2 → 20.23 MiB` GUI heap · `2,707` Rust + `1,025` GJS tests ([Performance](https://github.com/hamza-gouda1/asusius/blob/main/docs/PERFORMANCE.md)) |
 | **[rtl8852ce-bt-coex](https://github.com/hamza-gouda1/rtl8852ce-bt-coex)** | Linux Kernel (`rtw89`), DKMS | `35/35` FW refusals traced · `5 GHz` A2DP `0–7%` → `100%` ([Postmortem](https://hamza-gouda1.github.io/writing/rtw89-coex/)) |
 | **[gaze-turbo](https://github.com/hamza-gouda1/gaze-turbo)** | Rust, V4L2, ONNX, PAM | `7` merged upstream PRs · `p50 324.0 ms` (`74.0 MB` cgroup) ([Benchmarks](https://github.com/hamza-gouda1/gaze-turbo#live-on-hardware-v070-benchmark-fx608jhr-2026-12-26)) |
 | **[espial](https://github.com/hamza-gouda1/espial)** | Rust, MCP, GNOME Shell | `v0.4.0`: `2.21 MiB` (`0 unsafe`) · `8` providers + MCP ([crates.io](https://crates.io/crates/espial)) |
